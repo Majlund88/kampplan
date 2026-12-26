@@ -73,4 +73,18 @@ details[open]{padding-bottom:12px}
 #toast>div{pointer-events:auto;background:#10222f;color:#fff;border:1px solid #52697a;border-radius:8px;padding:8px 8px 8px 16px;display:flex;gap:14px;align-items:center;min-height:50px}
 #toast button{background:var(--sun);color:#10222f}
 table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:7px 8px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
+.score{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;background:var(--blue);color:#fff;border-radius:8px;padding:14px 12px;text-align:center}
+.score span,.score small{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.score span{font-weight:600}.score b{display:block;font:700 clamp(50px,15vw,92px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.score .mid b{font-size:clamp(38px,11vw,66px);color:var(--sun);padding:7px 0}
+button.big{min-height:56px;font-size:19px;padding:12px 26px}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.acts button{min-height:64px;font-size:19px}
+.acts:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:700px){.acts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}.pick button{flex-direction:column;gap:2px;min-height:70px;padding:8px 4px;overflow-wrap:anywhere}.pick b{font:700 28px/1 "Barlow Condensed",sans-serif}
+.tap svg{cursor:pointer;touch-action:manipulation}
+.susp{background:var(--sun);color:#10222f;padding:10px 14px;border-radius:6px;font-size:18px;max-width:none}.susp.them{background:var(--soft);color:var(--ink)}.susp b{font-variant-numeric:tabular-nums}
+.log li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:8px 0}.log time{font-weight:600;font-variant-numeric:tabular-nums}.log li>span{flex:1 1 130px}
+.log button{padding:8px 10px;font-size:15px;min-height:44px}
+.sum{font-size:20px;margin-top:10px}.sum b{font:700 32px/1 "Barlow Condensed",sans-serif}
+@media(max-width:400px){nav a{font-size:13px}}
 @media print{:root{color-scheme:light;--bg:#fff!important;--ink:#000!important;--mute:#333!important;--rule:#999!important}nav,.noprint,#toast,.back{display:none!important}#top{background:none;color:#000}#top p{color:#000}#app{padding:0}.board{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font-size:12pt}h2{margin-top:16pt;break-after:avoid}tr{break-inside:avoid}}
